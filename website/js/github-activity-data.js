@@ -1,49 +1,12 @@
 // AUTO-GENERIERT via scripts/build-github-activity.mjs — NICHT manuell editieren!
-// Letzte Aktualisierung: 2026-11-28T14:56:03.561Z
+// Letzte Aktualisierung: 2026-11-29T14:55:15.059Z
 
 const githubActivity = {
-  "generatedAt": "2026-11-28T14:56:03.561Z",
+  "generatedAt": "2026-11-29T14:55:15.059Z",
   "user": "yusef03",
-  "totalContributions": 1139,
+  "totalContributions": 1141,
   "calendar": {
     "weeks": [
-      [
-        {
-          "date": "2025-11-23",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-24",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-25",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-26",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-27",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-28",
-          "count": 4,
-          "level": 4
-        },
-        {
-          "date": "2025-11-29",
-          "count": 0,
-          "level": 0
-        }
-      ],
       [
         {
           "date": "2025-11-30",
@@ -1964,6 +1927,43 @@ const githubActivity = {
         },
         {
           "date": "2026-11-28",
+          "count": 2,
+          "level": 1
+        }
+      ],
+      [
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": null,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": null,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": null,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": null,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": null,
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": null,
           "count": 0,
           "level": 0
         }
@@ -1972,68 +1972,68 @@ const githubActivity = {
     "monthLabels": [
       {
         "label": "10",
-        "date": "2025-11-23",
+        "date": "2025-11-30",
         "weekIndex": 0
       },
       {
         "label": "11",
         "date": "2025-12-07",
-        "weekIndex": 2
+        "weekIndex": 1
       },
       {
         "label": "0",
         "date": "2026-01-04",
-        "weekIndex": 6
+        "weekIndex": 5
       },
       {
         "label": "1",
         "date": "2026-02-01",
-        "weekIndex": 10
+        "weekIndex": 9
       },
       {
         "label": "2",
         "date": "2026-03-01",
-        "weekIndex": 14
+        "weekIndex": 13
       },
       {
         "label": "3",
         "date": "2026-04-05",
-        "weekIndex": 19
+        "weekIndex": 18
       },
       {
         "label": "4",
         "date": "2026-05-03",
-        "weekIndex": 23
+        "weekIndex": 22
       },
       {
         "label": "5",
         "date": "2026-06-07",
-        "weekIndex": 28
+        "weekIndex": 27
       },
       {
         "label": "6",
         "date": "2026-07-05",
-        "weekIndex": 32
+        "weekIndex": 31
       },
       {
         "label": "7",
         "date": "2026-08-02",
-        "weekIndex": 36
+        "weekIndex": 35
       },
       {
         "label": "8",
         "date": "2026-09-06",
-        "weekIndex": 41
+        "weekIndex": 40
       },
       {
         "label": "9",
         "date": "2026-10-04",
-        "weekIndex": 45
+        "weekIndex": 44
       },
       {
         "label": "10",
         "date": "2026-11-01",
-        "weekIndex": 49
+        "weekIndex": 48
       }
     ]
   },
