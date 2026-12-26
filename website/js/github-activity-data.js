@@ -1,10 +1,10 @@
 // AUTO-GENERIERT via scripts/build-github-activity.mjs — NICHT manuell editieren!
-// Letzte Aktualisierung: 2026-12-25T12:57:21.514Z
+// Letzte Aktualisierung: 2026-12-26T12:18:29.977Z
 
 const githubActivity = {
-  "generatedAt": "2026-12-25T12:57:21.514Z",
+  "generatedAt": "2026-12-26T12:18:29.977Z",
   "user": "yusef03",
-  "totalContributions": 931,
+  "totalContributions": 1008,
   "calendar": {
     "weeks": [
       [
@@ -632,19 +632,19 @@ const githubActivity = {
         },
         {
           "date": "2026-04-18",
-          "count": 77,
+          "count": 89,
           "level": 4
         }
       ],
       [
         {
           "date": "2026-04-19",
-          "count": 71,
+          "count": 84,
           "level": 4
         },
         {
           "date": "2026-04-20",
-          "count": 20,
+          "count": 24,
           "level": 4
         },
         {
@@ -681,7 +681,7 @@ const githubActivity = {
         },
         {
           "date": "2026-04-27",
-          "count": 10,
+          "count": 12,
           "level": 4
         },
         {
@@ -691,7 +691,7 @@ const githubActivity = {
         },
         {
           "date": "2026-04-29",
-          "count": 5,
+          "count": 6,
           "level": 4
         },
         {
@@ -701,7 +701,7 @@ const githubActivity = {
         },
         {
           "date": "2026-05-01",
-          "count": 33,
+          "count": 35,
           "level": 4
         },
         {
@@ -733,24 +733,24 @@ const githubActivity = {
         },
         {
           "date": "2026-05-07",
-          "count": 4,
+          "count": 6,
           "level": 4
         },
         {
           "date": "2026-05-08",
-          "count": 14,
+          "count": 21,
           "level": 4
         },
         {
           "date": "2026-05-09",
-          "count": 26,
+          "count": 39,
           "level": 4
         }
       ],
       [
         {
           "date": "2026-05-10",
-          "count": 6,
+          "count": 11,
           "level": 4
         },
         {
@@ -817,15 +817,15 @@ const githubActivity = {
         },
         {
           "date": "2026-05-23",
-          "count": 0,
-          "level": 0
+          "count": 4,
+          "level": 4
         }
       ],
       [
         {
           "date": "2026-05-24",
-          "count": 0,
-          "level": 0
+          "count": 2,
+          "level": 1
         },
         {
           "date": "2026-05-25",
@@ -1959,11 +1959,11 @@ const githubActivity = {
         },
         {
           "date": "2026-12-25",
-          "count": 0,
-          "level": 0
+          "count": 10,
+          "level": 4
         },
         {
-          "date": null,
+          "date": "2026-12-26",
           "count": 0,
           "level": 0
         }
@@ -2045,28 +2045,28 @@ const githubActivity = {
   },
   "languages": [
     {
-      "name": "HTML",
-      "percent": 47.3
+      "name": "TypeScript",
+      "percent": 30.8
     },
     {
-      "name": "TypeScript",
-      "percent": 24.4
+      "name": "HTML",
+      "percent": 29.3
     },
     {
       "name": "JavaScript",
-      "percent": 11.2
+      "percent": 13.9
     },
     {
       "name": "Python",
-      "percent": 7.1
+      "percent": 13.7
     },
     {
       "name": "CSS",
-      "percent": 5.2
+      "percent": 6.4
     },
     {
       "name": "Other",
-      "percent": 4.8
+      "percent": 5.9
     }
   ]
 };
